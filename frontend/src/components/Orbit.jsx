@@ -75,7 +75,7 @@ const Orbit = ({ me, devs, selectedId, sentIds, onSelect }) => {
                       {isSent && (
                         <span className="absolute -right-0.5 -top-0.5 h-4 w-4 rounded-full border-2 border-white bg-secondary"></span>
                       )}
-                      <span className="absolute left-1/2 top-full -translate-x-1/2 whitespace-nowrap rounded-full bg-white/85 px-1.5 text-[11px] font-medium">
+                      <span className="absolute left-1/2 top-full -translate-x-1/2 whitespace-nowrap rounded-full bg-base-100/85 px-1.5 text-[11px] font-medium">
                         {dev.firstname}
                       </span>
                     </span>

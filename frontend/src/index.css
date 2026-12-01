@@ -6,24 +6,27 @@
 @plugin "daisyui/theme" {
   name: "devsphere";
   default: true;
-  color-scheme: light;
+  color-scheme: dark;
 
-  --color-base-100: #ffffff;
-  --color-base-200: #f7f5ff;
-  --color-base-300: #e4e1f5;
-  --color-base-content: #231f4d;
+  --color-base-100: #131824;
+  --color-base-200: #0a0d14;
+  --color-base-300: #242c3d;
+  --color-base-content: #e9edf3;
 
-  --color-primary: #4f46a5;
-  --color-primary-content: #ffffff;
-  --color-secondary: #ff6b81;
-  --color-secondary-content: #ffffff;
-  --color-neutral: #231f4d;
-  --color-neutral-content: #ffffff;
+  --color-primary: #5ab9fc;
+  --color-primary-content: #06121f;
 
-  --color-success: #2fb384;
-  --color-success-content: #ffffff;
-  --color-error: #d6334a;
-  --color-error-content: #ffffff;
+  --color-secondary: #ff7a90;
+  --color-secondary-content: #1a0a0e;
+
+  --color-neutral: #1b2233;
+  --color-neutral-content: #e9edf3;
+
+  --color-success: #3ddc97;
+  --color-success-content: #04140c;
+
+  --color-error: #ff6b6b;
+  --color-error-content: #1c0606;
 
   --radius-box: 1rem;
   --radius-field: 0.5rem;
@@ -290,7 +293,7 @@ html {
   animation: hm-core 3s ease-in-out infinite;
 }
 @keyframes hm-core {
-  50% { box-shadow: 0 0 0 10px rgba(79, 70, 165, 0.15); }
+  50% { box-shadow: 0 0 0 10px rgba(90, 185, 252, 0.18); }
 }
 .hm-spin {
   animation: orbit 14s linear infinite;

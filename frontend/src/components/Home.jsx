@@ -33,12 +33,12 @@ const Home = () => {
   return (
     <div className="relative min-h-screen overflow-x-clip bg-base-200 px-4 text-base-content">
       {/* soft colour blobs */}
-      <div className="pointer-events-none absolute -left-32 top-5 h-[420px] w-[420px] rounded-full bg-[#C9C3F5] opacity-55 blur-3xl"></div>
-      <div className="pointer-events-none absolute -right-24 top-40 h-[360px] w-[360px] rounded-full bg-[#FFD3DA] opacity-55 blur-3xl"></div>
+      <div className="pointer-events-none absolute -left-32 top-5 h-[420px] w-[420px] rounded-full bg-[#1f4a7a] opacity-55 blur-3xl"></div>
+      <div className="pointer-events-none absolute -right-24 top-40 h-[360px] w-[360px] rounded-full bg-[#14335c] opacity-55 blur-3xl"></div>
 
       {/* floating glass nav */}
       <nav
-        className="sticky top-3 z-20 mx-auto mt-3.5 flex max-w-[780px] items-center justify-between rounded-full border border-base-300 bg-white/80 py-2 pl-5 pr-2 shadow-lg shadow-primary/10 backdrop-blur"
+        className="sticky top-3 z-20 mx-auto mt-3.5 flex max-w-[780px] items-center justify-between rounded-full border border-base-300 bg-base-100/80 py-2 pl-5 pr-2 shadow-lg shadow-primary/10 backdrop-blur"
         aria-label="Main"
       >
         <Brand />
@@ -229,7 +229,7 @@ const Home = () => {
           <div className="rounded-[26px] border border-primary bg-primary p-5 text-primary-content transition-transform hover:-translate-y-1 hover:shadow-lg">
             <h3 className="font-display text-[22px] font-extrabold">Join in one tap</h3>
             <p className="text-[15px] opacity-80">The owner reviews your request.</p>
-            <div className="relative mt-4 h-11 rounded-full bg-white text-[15px] font-semibold text-neutral" aria-hidden="true">
+            <div className="relative mt-4 h-11 rounded-full bg-base-100 text-[15px] font-semibold text-neutral" aria-hidden="true">
               <span className="hm-flip-a absolute inset-0 flex items-center justify-center">Request to join</span>
               <span className="hm-flip-b absolute inset-0 flex items-center justify-center gap-2 text-success">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
@@ -297,7 +297,7 @@ const Home = () => {
             <h3 className="max-w-[580px] font-display text-[clamp(24px,4vw,36px)] font-extrabold leading-tight">
               Ready to start your next project with the right people?
             </h3>
-            <Link to="/signup" className="btn btn-lg rounded-full border-white bg-white text-neutral">
+            <Link to="/signup" className="btn btn-lg rounded-full border-white bg-base-100 text-neutral">
               Create your profile
             </Link>
           </div>

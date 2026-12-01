@@ -26,7 +26,7 @@ const NavBar = () => {
 
   return (
     <div className="sticky top-3 z-20 px-3 pt-3">
-      <nav className="mx-auto max-w-5xl flex items-center justify-between rounded-full border border-base-300 bg-white/80 backdrop-blur-md pl-5 pr-2 py-2 shadow-lg">
+      <nav className="mx-auto max-w-5xl flex items-center justify-between rounded-full border border-base-300 bg-base-100/80 backdrop-blur-md pl-5 pr-2 py-2 shadow-lg">
         <Link to="/feed" className="flex items-center gap-2 font-display text-xl font-extrabold">
           <svg viewBox="0 0 28 28" className="w-6 h-6" aria-hidden="true">
             <circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" strokeWidth="2" />
